@@ -91,8 +91,9 @@ full run took about 2 minute with at most about 0.9 GB of memory. On GitHub's st
 
 `bash scripts/download.sh` (run by `pixi run reproduce`) downloads every file listed in
 `metadata/sources.tsv` into `data/raw/`, makes the files read-only and checks them
-against `metadata/checksums.sha256`. The analysis uses the 2,785 unstimulated singlet
-CD14+ monocytes (126–779 per donor). Every metadata file is explained in
+against `metadata/checksums.sha256`. The analysis selects the 2,785 unstimulated singlet
+CD14+ monocytes (126–779 per donor); 2,770 of them pass quality control and are
+analysed (see `results/tables/02_dataset_size.csv`). Every metadata file is explained in
 `metadata/README.md`.
 
 ### Data availability statement
