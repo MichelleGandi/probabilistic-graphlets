@@ -1,8 +1,6 @@
 # Calibrated Probabilistic Graphlets
 
-[![DOI](https://sandbox.zenodo.org/badge/github/1473660592.svg)](https://handle.test.datacite.org/10.5072/zenodo.656232)
-
-*Practice DOI from the Zenodo sandbox (not a permanent identifier). A real DOI will be added with release v1.0.0.*
+[![DOI](https://zenodo.org/badge/github/1473660592.svg)](https://doi.org/10.5281/zenodo.25015624)
 
 Do graphlet features from a **calibrated probabilistic** gene co-expression network
 predict gene function better than features from **thresholded (binary)** networks made
