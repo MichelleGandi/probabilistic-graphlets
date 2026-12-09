@@ -10,8 +10,8 @@ authors:
     orcid: "https://orcid.org/0009-0004-1593-1446"
 repository-code: "https://github.com/MichelleGandi/probabilistic-graphlets"
 license: MIT
-version: 0.1.0
-date-released: "2026-11-27"
+version: 1.0.0
+date-released: "2026-12-09"
 keywords:
   - network biology
   - graphlets
